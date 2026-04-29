@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Janvi Clinic | Dental Care – Kanpur Nagar, Uttar Pradesh</title>
+  <meta name="description" content="Janvi Clinic offers trusted, gentle dental care near RG International College, Kanpur Nagar, Uttar Pradesh. Book your appointment today." />
+  <meta name="keywords" content="dentist kanpur, dental clinic kanpur nagar, janvi clinic, teeth whitening kanpur, dental care uttar pradesh, RG International College dentist" />
+  <meta name="author" content="Janvi Clinic" />
+  <!-- Open Graph for Google Search appearance -->
+  <meta property="og:title" content="Janvi Clinic | Dental Care – Kanpur Nagar" />
+  <meta property="og:description" content="Gentle, expert dental care near RG International College, Kanpur Nagar, UP." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --cream: #faf8f4;
+      --white: #ffffff;
+      --teal: #1a7a6e;
+      --teal-light: #e8f5f3;
+      --teal-mid: #2a9d8e;
+      --charcoal: #1e1e1e;
+      --grey: #6b6b6b;
+      --border: #e5e0d8;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'DM Sans', sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-sans); background: var(--cream); color: var(--charcoal); line-height: 1.6; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(250,248,244,0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5%; height: 68px;
+    }
+    .nav-logo { font-family: var(--font-serif); font-size: 1.5rem; font-weight: 700; color: var(--teal); letter-spacing: 0.02em; text-decoration: none; }
+    .nav-logo span { color: var(--charcoal); }
+    .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+    .nav-links a { font-size: 0.85rem; font-weight: 500; color: var(--grey); text-decoration: none; letter-spacing: 0.06em; text-transform: uppercase; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--teal); }
+    .nav-cta { background: var(--teal); color: white; border: none; padding: 0.55rem 1.3rem; border-radius: 2px; font-family: var(--font-sans); font-size: 0.82rem; font-weight: 500; cursor: pointer; letter-spacing: 0.05em; text-transform: uppercase; transition: background 0.2s; text-decoration: none; }
+    .nav-cta:hover { background: var(--teal-mid); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+    .hamburger span { width: 24px; height: 2px; background: var(--charcoal); border-radius: 2px; transition: 0.3s; }
+
+    /* ── HERO ── */
+    #home {
+      min-height: 100vh; display: flex; align-items: center;
+      padding: 120px 5% 80px;
+      background: var(--cream);
+      position: relative; overflow: hidden;
+    }
+    .hero-bg-shape {
+      position: absolute; right: -80px; top: 50%; transform: translateY(-50%);
+      width: 560px; height: 560px;
+      background: var(--teal-light);
+      border-radius: 50%; opacity: 0.6;
+    }
+    .hero-content { position: relative; z-index: 1; max-width: 620px; }
+    .hero-tag { display: inline-block; background: var(--teal-light); color: var(--teal); font-size: 0.78rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.4rem 1rem; border-radius: 2px; margin-bottom: 1.5rem; }
+    .hero-title { font-family: var(--font-serif); font-size: clamp(3rem, 6vw, 5rem); line-height: 1.1; font-weight: 700; color: var(--charcoal); margin-bottom: 1.5rem; }
+    .hero-title em { color: var(--teal); font-style: normal; }
+    .hero-subtitle { font-size: 1.05rem; color: var(--grey); max-width: 460px; margin-bottom: 2.5rem; font-weight: 300; line-height: 1.8; }
+    .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn-primary { background: var(--teal); color: white; padding: 0.85rem 2rem; border-radius: 2px; text-decoration: none; font-weight: 500; font-size: 0.9rem; letter-spacing: 0.04em; transition: background 0.2s, transform 0.2s; }
+    .btn-primary:hover { background: var(--teal-mid); transform: translateY(-2px); }
+    .btn-outline { border: 1.5px solid var(--teal); color: var(--teal); padding: 0.85rem 2rem; border-radius: 2px; text-decoration: none; font-weight: 500; font-size: 0.9rem; letter-spacing: 0.04em; transition: all 0.2s; }
+    .btn-outline:hover { background: var(--teal); color: white; }
+    .hero-stats { display: flex; gap: 3rem; margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+    .stat-num { font-family: var(--font-serif); font-size: 2.2rem; font-weight: 700; color: var(--teal); }
+    .stat-label { font-size: 0.78rem; color: var(--grey); letter-spacing: 0.04em; text-transform: uppercase; }
+
+    /* ── SECTION SHARED ── */
+    section { padding: 90px 5%; }
+    .section-tag { display: inline-block; background: var(--teal-light); color: var(--teal); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.35rem 0.9rem; border-radius: 2px; margin-bottom: 1rem; }
+    .section-title { font-family: var(--font-serif); font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; line-height: 1.15; color: var(--charcoal); margin-bottom: 1rem; }
+    .section-sub { color: var(--grey); font-weight: 300; font-size: 1rem; max-width: 520px; line-height: 1.8; margin-bottom: 3rem; }
+
+    /* ── SERVICES ── */
+    #services { background: var(--white); }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5px; background: var(--border); border: 1.5px solid var(--border); }
+    .service-card { background: var(--white); padding: 2.5rem 2rem; transition: background 0.25s; cursor: default; }
+    .service-card:hover { background: var(--teal-light); }
+    .service-icon { font-size: 2rem; margin-bottom: 1.2rem; }
+    .service-name { font-family: var(--font-serif); font-size: 1.3rem; font-weight: 600; color: var(--charcoal); margin-bottom: 0.6rem; }
+    .service-desc { font-size: 0.88rem; color: var(--grey); line-height: 1.7; }
+
+    /* ── ABOUT ── */
+    #about { background: var(--cream); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; }
+    .about-visual {
+      background: var(--teal-light);
+      border-radius: 4px;
+      height: 440px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      position: relative; overflow: hidden;
+    }
+    .about-visual-icon { font-size: 5rem; margin-bottom: 1rem; opacity: 0.7; }
+    .about-visual-text { font-family: var(--font-serif); font-size: 1.1rem; color: var(--teal); font-weight: 600; }
+    .about-badge {
+      position: absolute; bottom: 2rem; right: 2rem;
+      background: var(--teal); color: white; padding: 1rem 1.4rem; border-radius: 4px;
+      font-family: var(--font-serif); font-size: 1.6rem; font-weight: 700; line-height: 1.1; text-align: center;
+    }
+    .about-badge small { font-family: var(--font-sans); font-size: 0.7rem; font-weight: 400; display: block; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.8; }
+    .about-text h2 { font-family: var(--font-serif); font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 700; line-height: 1.2; color: var(--charcoal); margin-bottom: 1.2rem; }
+    .about-text p { color: var(--grey); font-size: 0.95rem; line-height: 1.9; margin-bottom: 1rem; font-weight: 300; }
+    .about-features { margin-top: 2rem; display: flex; flex-direction: column; gap: 0.8rem; }
+    .feature-item { display: flex; align-items: center; gap: 0.8rem; font-size: 0.9rem; color: var(--charcoal); font-weight: 400; }
+    .feature-dot { width: 8px; height: 8px; background: var(--teal); border-radius: 50%; flex-shrink: 0; }
+
+    /* ── CONTACT ── */
+    #contact { background: var(--charcoal); color: white; }
+    #contact .section-tag { background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.7); }
+    #contact .section-title { color: white; }
+    #contact .section-sub { color: rgba(255,255,255,0.6); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+    .contact-info { display: flex; flex-direction: column; gap: 2rem; }
+    .contact-item { display: flex; gap: 1.2rem; align-items: flex-start; }
+    .contact-icon { font-size: 1.3rem; margin-top: 0.1rem; }
+    .contact-label { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-bottom: 0.25rem; }
+    .contact-value { font-size: 0.95rem; color: rgba(255,255,255,0.85); font-weight: 300; line-height: 1.6; }
+    .contact-form { display: flex; flex-direction: column; gap: 1rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+    .form-group label { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.5); }
+    .form-group input, .form-group textarea, .form-group select {
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
+      color: white; padding: 0.8rem 1rem; border-radius: 2px;
+      font-family: var(--font-sans); font-size: 0.9rem;
+      transition: border-color 0.2s; outline: none;
+    }
+    .form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color: var(--teal-mid); }
+    .form-group textarea { resize: vertical; min-height: 100px; }
+    .form-group select option { background: var(--charcoal); }
+    .form-submit {
+      background: var(--teal); color: white; border: none; padding: 0.9rem 2rem;
+      font-family: var(--font-sans); font-size: 0.88rem; font-weight: 500; letter-spacing: 0.06em;
+      text-transform: uppercase; cursor: pointer; border-radius: 2px; transition: background 0.2s; margin-top: 0.5rem;
+    }
+    .form-submit:hover { background: var(--teal-mid); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #111; color: rgba(255,255,255,0.4);
+      padding: 2rem 5%; display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.8rem; flex-wrap: wrap; gap: 1rem;
+    }
+    footer a { color: rgba(255,255,255,0.4); text-decoration: none; }
+
+    /* ── MOBILE ── */
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .form-row { grid-template-columns: 1fr; }
+      .hero-stats { gap: 2rem; }
+      .about-visual { height: 280px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-logo" href="#home">Janvi <span>Clinic</span></a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="nav-cta" href="#contact">Book Appointment</a>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home">
+    <div class="hero-bg-shape"></div>
+    <div class="hero-content">
+      <div class="hero-tag">📍 Near RG International College, Kanpur Nagar</div>
+      <h1 class="hero-title">Your Smile,<br>Our <em>Expertise</em></h1>
+      <p class="hero-subtitle">Janvi Clinic provides gentle, expert dental care for the whole family. Trusted by patients across Kanpur Nagar, Uttar Pradesh.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Book Appointment</a>
+        <a href="#services" class="btn-outline">Our Services</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num">500+</div>
+          <div class="stat-label">Happy Patients</div>
+        </div>
+        <div>
+          <div class="stat-num">10+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div>
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Gentle Care</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="section-tag">What We Offer</div>
+    <h2 class="section-title">Our Dental Services</h2>
+    <p class="section-sub">Comprehensive dental treatments delivered with care, precision, and the latest techniques.</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🦷</div>
+        <div class="service-name">General Dentistry</div>
+        <div class="service-desc">Routine check-ups, fillings, extractions, and preventive care to keep your teeth healthy.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">✨</div>
+        <div class="service-name">Teeth Whitening</div>
+        <div class="service-desc">Professional whitening treatments that give you a brighter, more confident smile.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔬</div>
+        <div class="service-name">Root Canal Treatment</div>
+        <div class="service-desc">Pain-free RCT with modern techniques to save your natural tooth effectively.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">😁</div>
+        <div class="service-name">Dental Braces & Aligners</div>
+        <div class="service-desc">Straighten your teeth with braces or invisible aligners for a perfect smile.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🛡️</div>
+        <div class="service-name">Crowns & Bridges</div>
+        <div class="service-desc">Restore damaged or missing teeth with high-quality crowns and bridge solutions.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">👶</div>
+        <div class="service-name">Paediatric Dentistry</div>
+        <div class="service-desc">Gentle, child-friendly dental care that makes young patients feel safe and comfortable.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-visual-icon">🏥</div>
+        <div class="about-visual-text">Janvi Clinic, Kanpur Nagar</div>
+        <div class="about-badge">
+          10+<br>
+          <small>Years of Care</small>
+        </div>
+      </div>
+      <div class="about-text">
+        <div class="section-tag">About Us</div>
+        <h2>A Clinic Built on Trust &amp; Gentle Care</h2>
+        <p>Janvi Clinic has been serving the people of Kanpur Nagar, Uttar Pradesh with compassionate dental care. Conveniently located near RG International College, we are easily accessible for students, families, and working professionals alike.</p>
+        <p>Our goal is simple: make every patient feel at ease, explain every treatment clearly, and deliver results that last. We combine modern dental technology with a warm, personal approach.</p>
+        <div class="about-features">
+          <div class="feature-item"><div class="feature-dot"></div>Experienced, qualified dental professionals</div>
+          <div class="feature-item"><div class="feature-dot"></div>Modern equipment & sterilised instruments</div>
+          <div class="feature-item"><div class="feature-dot"></div>Affordable treatment packages</div>
+          <div class="feature-item"><div class="feature-dot"></div>Walk-ins welcome, appointments preferred</div>
+          <div class="feature-item"><div class="feature-dot"></div>Located near RG International College, Kanpur Nagar</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-tag">Get In Touch</div>
+    <h2 class="section-title">Book Your Appointment</h2>
+    <p class="section-sub">Fill in the form or reach us directly. We'll confirm your slot as soon as possible.</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Address</div>
+            <div class="contact-value">Near RG International College,<br>Kanpur Nagar, Uttar Pradesh, India</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value">+91 XXXXX XXXXX<br><small style="opacity:0.5;font-size:0.8rem;">(Update with your number)</small></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <div class="contact-label">Clinic Hours</div>
+            <div class="contact-value">Mon – Sat: 9:00 AM – 7:00 PM<br>Sunday: By Appointment</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">janviclinic@email.com<br><small style="opacity:0.5;font-size:0.8rem;">(Update with your email)</small></div>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="+91 XXXXX XXXXX" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Service Needed</label>
+          <select>
+            <option>General Check-up</option>
+            <option>Teeth Whitening</option>
+            <option>Root Canal Treatment</option>
+            <option>Dental Braces / Aligners</option>
+            <option>Crowns & Bridges</option>
+            <option>Paediatric Dentistry</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message (Optional)</label>
+          <textarea placeholder="Any specific concerns or preferred appointment time..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">Request Appointment →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>© 2025 Janvi Clinic, Kanpur Nagar, Uttar Pradesh. All rights reserved.</div>
+    <div>
+      <a href="#home">Home</a> &nbsp;·&nbsp;
+      <a href="#services">Services</a> &nbsp;·&nbsp;
+      <a href="#about">About</a> &nbsp;·&nbsp;
+      <a href="#contact">Contact</a>
+    </div>
+  </footer>
+
+  <!-- Structured Data for Google Search Console -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Janvi Clinic",
+    "description": "Gentle, expert dental care near RG International College, Kanpur Nagar, Uttar Pradesh.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Near RG International College",
+      "addressLocality": "Kanpur Nagar",
+      "addressRegion": "Uttar Pradesh",
+      "addressCountry": "IN"
+    },
+    "openingHours": ["Mo-Sa 09:00-19:00"],
+    "priceRange": "₹₹",
+    "medicalSpecialty": "Dentistry"
+  }
+  </script>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      alert('Thank you! We will contact you shortly to confirm your appointment.');
+      e.target.reset();
+    }
+    function toggleMenu() {
+      const links = document.querySelector('.nav-links');
+      const cta = document.querySelector('.nav-cta');
+      if (links.style.display === 'flex') {
+        links.style.display = 'none';
+        if(cta) cta.style.display = 'none';
+      } else {
+        links.style.display = 'flex';
+        links.style.flexDirection = 'column';
+        links.style.position = 'absolute';
+        links.style.top = '68px';
+        links.style.left = '0'; links.style.right = '0';
+        links.style.background = '#faf8f4';
+        links.style.padding = '1.5rem 5%';
+        links.style.borderBottom = '1px solid #e5e0d8';
+        if(cta) { cta.style.display = 'block'; }
+      }
+    }
+  </script>
+</body>
+</html>
